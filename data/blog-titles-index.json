@@ -1,13 +1,59 @@
 {
-  "generated": "2026-11-27T02:20:21.628Z",
+  "generated": "2026-11-29T02:19:57.423Z",
   "counts": {
-    "total": 421,
-    "en": 206,
-    "zh": 215,
+    "total": 423,
+    "en": 207,
+    "zh": 216,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "preschooler-comments-on-strangers-out-loud-ages-3-6-zh",
+      "lang": "zh-TW",
+      "title": "「那個阿姨怎麼那麼胖？」孩子在捷運上大聲評論陌生人，爸媽臉紅之外的三步驟（適合 3 到 6 歲）",
+      "description": "孩子在捷運、好市多、診所候診區，指著別人大聲問「他為什麼坐輪椅」「她為什麼沒有頭髮」。給 3 到 6 歲爸媽：學齡前孩子為什麼會這樣、當下第一句話怎麼說、回家後怎麼聊，以及用蒙特梭利「優雅與禮貌」和正向教養，教孩子保留好奇心，也學會顧及別人的感受。",
+      "tags": [
+        "學齡前行為",
+        "孩子童言無忌",
+        "同理心",
+        "談論差異",
+        "社交能力",
+        "正向教養",
+        "蒙特梭利",
+        "3-6歲"
+      ],
+      "ageGroup": [
+        "preschool"
+      ],
+      "pubDate": "2026-11-29",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/zh/blog/preschooler-comments-on-strangers-out-loud-ages-3-6-zh"
+    },
+    {
+      "slug": "preschooler-comments-on-strangers-out-loud-ages-3-6-en",
+      "lang": "en",
+      "title": "'Why Is That Man So Fat?' What to Say When Your Preschooler Comments on Strangers Out Loud (Ages 3 to 6)",
+      "description": "Your 4-year-old points at someone in the checkout line and asks about their body at full volume. For parents of 3- to 6-year-olds: why preschoolers do this, what to say in the first ten seconds, how to talk about it later, and the Montessori and positive parenting tools that teach curiosity and kindness together.",
+      "tags": [
+        "preschool behavior",
+        "embarrassing questions",
+        "kindness",
+        "talking about differences",
+        "social skills",
+        "positive parenting",
+        "montessori",
+        "ages 3-6"
+      ],
+      "ageGroup": [
+        "preschool"
+      ],
+      "pubDate": "2026-11-29",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/en/blog/preschooler-comments-on-strangers-out-loud-ages-3-6-en"
+    },
     {
       "slug": "toddler-climbs-everything-be-careful-ages-1-3-zh",
       "lang": "zh-TW",
