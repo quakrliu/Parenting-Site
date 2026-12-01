@@ -1,13 +1,61 @@
 {
-  "generated": "2026-11-29T02:19:57.423Z",
+  "generated": "2026-12-01T02:20:20.982Z",
   "counts": {
-    "total": 423,
-    "en": 207,
-    "zh": 216,
+    "total": 425,
+    "en": 208,
+    "zh": 217,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "kid-saw-scary-video-at-school-ages-6-9-zh",
+      "lang": "zh-TW",
+      "title": "同學在安親班給他看恐怖影片，孩子晚上不敢自己睡？爸媽當晚先這樣陪（適合 6 到 9 歲）",
+      "description": "同學拿哥哥的手機，在安親班播了一支恐怖影片，孩子當下跟著笑，晚上卻抱著枕頭站在你房門口。給 6 到 9 歲爸媽：當晚怎麼安撫、怎麼把孩子慢慢帶回自己的床，以及用蒙特梭利和正向教養，教孩子下次被拉去看可怕影片時怎麼做。",
+      "tags": [
+        "恐怖影片",
+        "孩子害怕",
+        "睡前",
+        "螢幕時間",
+        "網路安全",
+        "國小低年級",
+        "正向教養",
+        "蒙特梭利",
+        "6-9歲"
+      ],
+      "ageGroup": [
+        "school-age"
+      ],
+      "pubDate": "2026-12-01",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/zh/blog/kid-saw-scary-video-at-school-ages-6-9-zh"
+    },
+    {
+      "slug": "kid-saw-scary-video-at-school-ages-6-9-en",
+      "lang": "en",
+      "title": "A Classmate Showed Your 7-Year-Old a Scary Video. Now They Won't Sleep Alone (Ages 6-9)",
+      "description": "Someone at school pulled up a creepy video on a tablet or a big sibling's phone, and now your child needs the hall light on and you in the room. For parents of 6- to 9-year-olds: what to say tonight, how to rebuild bedtime without a months-long sleepover, and how to prepare your child for the next video without banning every screen.",
+      "tags": [
+        "scary videos",
+        "fears",
+        "bedtime",
+        "screen time",
+        "online safety",
+        "early elementary",
+        "positive parenting",
+        "montessori",
+        "ages 6-9"
+      ],
+      "ageGroup": [
+        "school-age"
+      ],
+      "pubDate": "2026-12-01",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/en/blog/kid-saw-scary-video-at-school-ages-6-9-en"
+    },
     {
       "slug": "preschooler-comments-on-strangers-out-loud-ages-3-6-zh",
       "lang": "zh-TW",

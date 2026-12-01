@@ -360,6 +360,7 @@ AAP最大的轉變是移除「2歲以下零螢幕、2-5歲每天1小時」的硬
 - [AI 幫女兒想答案，那她自己在想什麼？工程師爸爸的「大腦外包」焦慮自救指南](/zh/blog/ai-cognitive-debt-kids-zh)
 - [睡前滑 iPad 半小時，她十一點還醒著：螢幕與睡眠的真相](/zh/blog/screen-time-sleep-bedtime-zh)
 - [國中孩子半夜不睡、週末睡到中午？先別沒收手機，爸媽可以這樣談](/zh/blog/teen-awake-midnight-sleeps-till-noon-ages-12-15-zh)
+- [同學在安親班給他看恐怖影片，孩子晚上不敢自己睡？爸媽當晚先這樣陪](/zh/blog/kid-saw-scary-video-at-school-ages-6-9-zh)
 - [螢幕時間跟焦慮症有關？2026 年 5 萬名兒童研究揭露的真相](/zh/blog/screen-time-anxiety-depression-study-2026-zh)
 - [「拜託不要沒收我手機」：孩子在班級 LINE 群組被 P 圖嘲笑，爸媽第一時間怎麼接](/zh/blog/cyberbullying-mean-group-chat-ages-9-12-zh)
 - [發現國中孩子把心事都跟 AI 說，卻什麼都不跟你講？爸媽當晚可以這樣接](/zh/blog/teen-tells-ai-chatbot-instead-of-you-ages-12-15-zh)

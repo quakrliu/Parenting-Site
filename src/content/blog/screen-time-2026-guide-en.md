@@ -347,6 +347,7 @@ Explore more in our Screen Time series:
 - [Is AI Doing My Kid's Thinking For Her? What "Cognitive Debt" Research Actually Says](/en/blog/ai-cognitive-debt-kids-en)
 - [iPad Before Bed: The Screen Time Rule That Can End Nightly Meltdowns](/en/blog/screen-time-sleep-bedtime-en)
 - [Awake at Midnight, Asleep Until Noon: What to Do When Your 13-Year-Old's Sleep Schedule Falls Apart](/en/blog/teen-awake-midnight-sleeps-till-noon-ages-12-15-en)
+- [A Classmate Showed Your 7-Year-Old a Scary Video. Now They Won't Sleep Alone (Ages 6-9)](/en/blog/kid-saw-scary-video-at-school-ages-6-9-en)
 - [Please Don't Take My Phone: What to Do When Your 11-Year-Old Is Being Mocked in a Group Chat](/en/blog/cyberbullying-mean-group-chat-ages-9-12-en)
 - [You Found Out Your 14-Year-Old Tells a Chatbot What They Won't Tell You](/en/blog/teen-tells-ai-chatbot-instead-of-you-ages-12-15-en)
 - [When Should My Kid Get a Phone? A Readiness Framework That Actually Helps](/en/blog/first-phone-decision-framework-en)
