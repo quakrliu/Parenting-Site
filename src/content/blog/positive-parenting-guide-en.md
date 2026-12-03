@@ -307,6 +307,7 @@ A: Consistency helps, but it isn't everything. A child who has one consistently 
 
 Explore more in our Positive Parenting series:
 
+- [Day Three of Winter Break and Your 13-Year-Old Hasn't Left Their Room: What Helps (Ages 12-15)](/en/blog/teen-hides-in-room-winter-break-ages-12-15-en)
 - ["Everyone's Going! You Never Let Me Do Anything!" What to Say When Your 14-Year-Old Pushes Back](/en/blog/teen-peer-pressure-everyone-is-going-en)
 - [The Shame Trap: 10 Phrases That Damage Trust (And What to Say Instead)](/en/blog/shame-trap-blame-phrases-rewrite-en)
 - [When Your Kid Goes From Telling You Everything to 'Fine': What's Actually Happening](/en/blog/child-withdrawal-reconnection-conversation-en)

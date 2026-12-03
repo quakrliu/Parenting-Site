@@ -1,13 +1,62 @@
 {
-  "generated": "2026-12-01T02:20:20.982Z",
+  "generated": "2026-12-03T02:20:07.834Z",
   "counts": {
-    "total": 425,
-    "en": 208,
-    "zh": 217,
+    "total": 427,
+    "en": 209,
+    "zh": 218,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "teen-hides-in-room-winter-break-ages-12-15-zh",
+      "lang": "zh-TW",
+      "title": "寒假第三天，國中孩子整天關在房間不出來？叫吃飯只回「等一下」，爸媽可以這樣做（適合 12 到 15 歲）",
+      "description": "房門一關就是一整天，碗放在門口，敲門只換來一句「幹嘛？」。給 12 到 15 歲孩子的爸媽：寒假躲房間哪些是正常、隔著門怎麼開口、怎麼在不吵架的前提下把孩子慢慢拉回客廳，以及什麼情況要提高警覺。",
+      "tags": [
+        "青少年",
+        "寒假",
+        "親子關係",
+        "親子溝通",
+        "國中生",
+        "螢幕時間",
+        "正向教養",
+        "蒙特梭利",
+        "12-15歲"
+      ],
+      "ageGroup": [
+        "tween",
+        "teen"
+      ],
+      "pubDate": "2026-12-03",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/zh/blog/teen-hides-in-room-winter-break-ages-12-15-zh"
+    },
+    {
+      "slug": "teen-hides-in-room-winter-break-ages-12-15-en",
+      "lang": "en",
+      "title": "Day Three of Winter Break and Your 13-Year-Old Hasn't Left Their Room: What Helps (Ages 12-15)",
+      "description": "The door is closed, the dishes are piling up outside it, and every knock gets a 'What?' For parents of 12- to 15-year-olds: what's normal about a teen who disappears over break, what to say through the door, and how to get a little connection back without a fight.",
+      "tags": [
+        "teens",
+        "winter break",
+        "parent-teen relationship",
+        "screen time",
+        "communication",
+        "positive parenting",
+        "montessori",
+        "ages 12-15"
+      ],
+      "ageGroup": [
+        "tween",
+        "teen"
+      ],
+      "pubDate": "2026-12-03",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/en/blog/teen-hides-in-room-winter-break-ages-12-15-en"
+    },
     {
       "slug": "kid-saw-scary-video-at-school-ages-6-9-zh",
       "lang": "zh-TW",

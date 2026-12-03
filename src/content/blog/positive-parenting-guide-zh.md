@@ -314,6 +314,7 @@ A：這是台灣很多家庭的真實狀況。不需要對抗，也不需要強�
 
 探索更多正向教養系列文章：
 
+- [寒假第三天，國中孩子整天關在房間不出來？叫吃飯只回「等一下」，爸媽可以這樣做（適合 12 到 15 歲）](/zh/blog/teen-hides-in-room-winter-break-ages-12-15-zh)
 - [「同學都去，只有我不能去！」國中孩子被同儕拉著走，爸媽怎麼回、怎麼教孩子拒絕](/zh/blog/teen-peer-pressure-everyone-is-going-zh)
 - [羞辱陷阱：10 句最傷孩子的話，正向教養教你怎麼換句話說](/zh/blog/shame-trap-blame-phrases-rewrite-zh)
 - [孩子從什麼都跟你說到只回『還好』？她不是不理你，是在自我保護](/zh/blog/child-withdrawal-reconnection-conversation-zh)
