@@ -1,13 +1,63 @@
 {
-  "generated": "2026-12-03T02:20:07.834Z",
+  "generated": "2026-12-05T02:19:42.627Z",
   "counts": {
-    "total": 427,
-    "en": 209,
-    "zh": 218,
+    "total": 429,
+    "en": 210,
+    "zh": 219,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "tween-picks-apart-her-face-after-scrolling-ages-9-12-zh",
+      "lang": "zh-TW",
+      "title": "「我好醜」：小五女兒滑完短影音，就站在鏡子前挑自己臉的毛病，爸媽第一句話怎麼接（適合 9 到 12 歲）",
+      "description": "滑了半小時「平價保養開箱」「素顏變美教學」，孩子關掉平板就衝去浴室照鏡子，說自己鼻子太大、皮膚好噁心。給 9 到 12 歲孩子爸媽的對話與做法：當下怎麼回、哪些話先別說、怎麼一起整理她看到的內容，又不把 3C 變成戰場。",
+      "tags": [
+        "國小高年級",
+        "身體意象",
+        "自信",
+        "3C",
+        "社群媒體",
+        "女孩",
+        "正向教養",
+        "蒙特梭利",
+        "9到12歲"
+      ],
+      "ageGroup": [
+        "school-age",
+        "tween"
+      ],
+      "pubDate": "2026-12-05",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/zh/blog/tween-picks-apart-her-face-after-scrolling-ages-9-12-zh"
+    },
+    {
+      "slug": "tween-picks-apart-her-face-after-scrolling-ages-9-12-en",
+      "lang": "en",
+      "title": "'I Look So Ugly': When Your 10-Year-Old Picks Apart Her Face After Scrolling (Ages 9-12)",
+      "description": "She came off a half hour of beauty videos and went straight to the bathroom mirror. For parents of 9- to 12-year-olds: what to say when your child starts criticizing her face or body, what not to say, and how to change what she sees online without a war over the tablet.",
+      "tags": [
+        "tweens",
+        "body image",
+        "self-esteem",
+        "screen time",
+        "social media",
+        "girls",
+        "positive parenting",
+        "montessori",
+        "ages 9-12"
+      ],
+      "ageGroup": [
+        "school-age",
+        "tween"
+      ],
+      "pubDate": "2026-12-05",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/en/blog/tween-picks-apart-her-face-after-scrolling-ages-9-12-en"
+    },
     {
       "slug": "teen-hides-in-room-winter-break-ages-12-15-zh",
       "lang": "zh-TW",
