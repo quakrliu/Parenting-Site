@@ -1,13 +1,59 @@
 {
-  "generated": "2026-12-05T02:19:42.627Z",
+  "generated": "2026-12-07T02:20:15.857Z",
   "counts": {
-    "total": 429,
-    "en": 210,
-    "zh": 219,
+    "total": 431,
+    "en": 211,
+    "zh": 220,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "toddler-touches-everything-at-grandmas-house-ages-1-3-zh",
+      "lang": "zh-TW",
+      "title": "一進阿嬤家就到處亂摸：茶具、神明桌、阿公的藥盒都想抓，爸媽怎麼辦？（適合 1 到 3 歲）",
+      "description": "年底聚會變多，兩歲寶貝一進長輩家就伸手抓茶杯、拉桌巾、翻阿公的藥盒，你一個下午說了五十次「不可以」。給 1 到 3 歲孩子爸媽的實戰做法：為什麼孩子就是忍不住、進門十分鐘的安全巡檢、隨身「可以摸籃」，還有比「不要碰」更有用的說法。",
+      "tags": [
+        "幼兒",
+        "1到3歲",
+        "阿公阿嬤",
+        "居家安全",
+        "年底聚會",
+        "蒙特梭利",
+        "正向教養",
+        "衝動控制"
+      ],
+      "ageGroup": [
+        "toddler"
+      ],
+      "pubDate": "2026-12-07",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/zh/blog/toddler-touches-everything-at-grandmas-house-ages-1-3-zh"
+    },
+    {
+      "slug": "toddler-touches-everything-at-grandmas-house-ages-1-3-en",
+      "lang": "en",
+      "title": "Your Toddler Touches Everything at Grandma's House: A Holiday Visit Survival Guide (Ages 1-3)",
+      "description": "Glass ornaments, a candy dish, Grandpa's pill organizer on the side table, and a 2-year-old who wants to hold all of it. For parents of 1- to 3-year-olds: why toddlers can't 'just not touch,' a 10-minute safety sweep, a portable yes-basket, and words that work better than 'No! Don't touch!'",
+      "tags": [
+        "toddlers",
+        "holidays",
+        "grandparents",
+        "safety",
+        "montessori",
+        "positive parenting",
+        "impulse control",
+        "ages 1-3"
+      ],
+      "ageGroup": [
+        "toddler"
+      ],
+      "pubDate": "2026-12-07",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/en/blog/toddler-touches-everything-at-grandmas-house-ages-1-3-en"
+    },
     {
       "slug": "tween-picks-apart-her-face-after-scrolling-ages-9-12-zh",
       "lang": "zh-TW",
