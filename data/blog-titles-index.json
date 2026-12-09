@@ -1,13 +1,60 @@
 {
-  "generated": "2026-12-07T02:20:15.857Z",
+  "generated": "2026-12-09T02:19:32.987Z",
   "counts": {
-    "total": 431,
-    "en": 211,
-    "zh": 220,
+    "total": 433,
+    "en": 212,
+    "zh": 221,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "preschooler-says-i-dont-like-this-gift-ages-3-6-zh",
+      "lang": "zh-TW",
+      "title": "「我不要這個，好醜！」幼兒園交換禮物，孩子當著同學媽媽的面嫌禮物，爸媽怎麼接？（適合 3 到 6 歲）",
+      "description": "聖誕節幼兒園交換禮物，孩子拆開一看是鉛筆盒，當場說「好醜，我不要」，送禮同學的媽媽就站在旁邊。給 3 到 6 歲孩子爸媽：孩子為什麼藏不住失望、當下十秒怎麼說、回家怎麼用蒙特梭利「優雅與禮貌」練習，還有過年拆紅包前可以先做的準備。",
+      "tags": [
+        "學齡前",
+        "3到6歲",
+        "交換禮物",
+        "感恩",
+        "禮貌",
+        "聖誕節",
+        "過年紅包",
+        "蒙特梭利",
+        "正向教養"
+      ],
+      "ageGroup": [
+        "preschool"
+      ],
+      "pubDate": "2026-12-09",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/zh/blog/preschooler-says-i-dont-like-this-gift-ages-3-6-zh"
+    },
+    {
+      "slug": "preschooler-says-i-dont-like-this-gift-ages-3-6-en",
+      "lang": "en",
+      "title": "'I Don't Like This One!' When Your Preschooler Opens a Gift and Says It Out Loud (Ages 3 to 6)",
+      "description": "Your 4-year-old tears open Aunt Linda's present, sees a sweater, and announces 'I don't want this.' For parents of 3- to 6-year-olds: why it happens, what to say in the moment, how to prepare before the next gift, and the Montessori and positive parenting tools that build real gratitude instead of a forced thank-you.",
+      "tags": [
+        "preschool behavior",
+        "gratitude",
+        "holiday gifts",
+        "manners",
+        "grace and courtesy",
+        "positive parenting",
+        "montessori",
+        "ages 3-6"
+      ],
+      "ageGroup": [
+        "preschool"
+      ],
+      "pubDate": "2026-12-09",
+      "author": "Mei Chen",
+      "youtubeId": null,
+      "url": "/en/blog/preschooler-says-i-dont-like-this-gift-ages-3-6-en"
+    },
     {
       "slug": "toddler-touches-everything-at-grandmas-house-ages-1-3-zh",
       "lang": "zh-TW",

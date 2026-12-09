@@ -360,3 +360,4 @@ A：這是台灣很多家庭的真實狀況。不需要對抗，也不需要強�
 - [「媽媽，弟弟沒洗手！」孩子整天告狀，3 步驟教他自己解決（適合 3 到 6 歲）](/zh/blog/preschooler-tattles-all-day-ages-3-6-zh)
 - [「我們家是不是很窮？」孩子拿家裡跟同學比，爸媽怎麼接（適合 9 到 12 歲）](/zh/blog/kid-asks-are-we-poor-ages-9-12-zh)
 - [「那個阿姨怎麼那麼胖？」孩子在捷運上大聲評論陌生人，爸媽的三步驟（適合 3 到 6 歲）](/zh/blog/preschooler-comments-on-strangers-out-loud-ages-3-6-zh)
+- [「我不要這個，好醜！」幼兒園交換禮物，孩子當面嫌禮物，爸媽怎麼接（適合 3 到 6 歲）](/zh/blog/preschooler-says-i-dont-like-this-gift-ages-3-6-zh)

@@ -355,3 +355,4 @@ Explore more in our Positive Parenting series:
 - [Your Preschooler Tattles All Day? How to Teach Telling vs Tattling (Ages 3 to 6)](/en/blog/preschooler-tattles-all-day-ages-3-6-en)
 - ['Are We Poor?' What to Say When Your 10-Year-Old Asks Why Their Friends Get More (Ages 9-12)](/en/blog/kid-asks-are-we-poor-ages-9-12-en)
 - ['Why Is That Man So Fat?' What to Say When Your Preschooler Comments on Strangers Out Loud (Ages 3 to 6)](/en/blog/preschooler-comments-on-strangers-out-loud-ages-3-6-en)
+- ['I Don't Like This One!' When Your Preschooler Opens a Gift and Says It Out Loud (Ages 3 to 6)](/en/blog/preschooler-says-i-dont-like-this-gift-ages-3-6-en)
