@@ -1,13 +1,61 @@
 {
-  "generated": "2026-12-09T02:19:32.987Z",
+  "generated": "2026-12-11T02:19:32.738Z",
   "counts": {
-    "total": 433,
-    "en": 212,
-    "zh": 221,
+    "total": 435,
+    "en": 213,
+    "zh": 222,
     "drafts": 0,
     "skipped": 0
   },
   "posts": [
+    {
+      "slug": "plans-cancelled-you-promised-meltdown-ages-6-9-zh",
+      "lang": "zh-TW",
+      "title": "「你明明答應我的！」寒假說好的遊樂園臨時取消，小一小二孩子崩潰大哭，爸媽怎麼接？（適合 6 到 9 歲）",
+      "description": "說好週六去遊樂園，週五半夜妹妹燒到 39 度，孩子一早聽到要取消，當場大吼「你明明答應我的！你每次都這樣！」給 6 到 9 歲孩子爸媽：為什麼這個年紀對「說話不算話」特別在意、崩潰當下第一分鐘怎麼說、事後怎麼道歉和補行程，以及用蒙特梭利與正向教養練出孩子的彈性。",
+      "tags": [
+        "國小低年級",
+        "6到9歲",
+        "失望",
+        "挫折容忍",
+        "寒假",
+        "計畫取消",
+        "信任",
+        "正向教養",
+        "蒙特梭利"
+      ],
+      "ageGroup": [
+        "school-age"
+      ],
+      "pubDate": "2026-12-11",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/zh/blog/plans-cancelled-you-promised-meltdown-ages-6-9-zh"
+    },
+    {
+      "slug": "plans-cancelled-you-promised-meltdown-ages-6-9-en",
+      "lang": "en",
+      "title": "'But You Promised!' When Winter Break Plans Fall Through and Your 7-Year-Old Falls Apart (Ages 6 to 9)",
+      "description": "The trampoline park was booked for Saturday. Then the baby spiked a fever, and your 7-year-old is on the hallway floor yelling 'You PROMISED!' For parents of 6- to 9-year-olds: why cancelled plans hit this age so hard, what to say in the first minute, how to plan holidays so a change doesn't feel like a betrayal, and the Montessori and positive parenting tools that build real flexibility.",
+      "tags": [
+        "school-age behavior",
+        "disappointment",
+        "frustration tolerance",
+        "winter break",
+        "holiday plans",
+        "trust",
+        "positive parenting",
+        "montessori",
+        "ages 6-9"
+      ],
+      "ageGroup": [
+        "school-age"
+      ],
+      "pubDate": "2026-12-11",
+      "author": "Ethan Moore",
+      "youtubeId": null,
+      "url": "/en/blog/plans-cancelled-you-promised-meltdown-ages-6-9-en"
+    },
     {
       "slug": "preschooler-says-i-dont-like-this-gift-ages-3-6-zh",
       "lang": "zh-TW",
